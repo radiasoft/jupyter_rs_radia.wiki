@@ -4,7 +4,7 @@
 
 2. ```cd <npm_package_name>``` where ```npm_package_name``` is from the details in step 1
 
-3. ```python setup.py;  pip install -e .```
+3. ```python setup.py build;  pip install -e .```
 
 4. ```pip install -e .```
 
