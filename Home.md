@@ -14,7 +14,7 @@
 
 7. Must also install lab extension: ```cd js;  jupyter labextension install .```
 
-8. Create python file and matching js file (expand on this)
+8. Create python file and matching js file (expand on this) [[Coding the widget]]
 
 
 after changes to javascript (otherwise changes do not get picked up):
